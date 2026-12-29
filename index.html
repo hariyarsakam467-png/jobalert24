@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ভারত ও পশ্চিমবঙ্গের চাকরির বিজ্ঞপ্তি, অ্যাডমিট কার্ড ও রেজাল্টের তথ্য।">
+<title>JOB ALERT 24 | India & West Bengal Jobs</title>
+<style>
+:root{--navy:#10233f;--blue:#2563eb;--light:#f3f6fb;--ink:#182235;--muted:#64748b;--line:#e5eaf2;--green:#087e55}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--light);color:var(--ink)}
+header{background:linear-gradient(120deg,#10233f,#1d4b83);color:#fff;padding:22px 18px 28px}
+.wrap{max-width:1100px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:24px;font-weight:850;letter-spacing:.4px}.brand span{color:#8fc5ff}
+.tag{font-size:13px;color:#dceaff}.hero{padding:28px 0 12px}.hero h1{font-size:clamp(26px,5vw,42px);line-height:1.15;margin:0 0 10px}.hero p{color:#dceaff;margin:0 0 20px}
+.search{display:flex;gap:8px;max-width:700px}.search input{flex:1;min-width:0;padding:14px 15px;border:0;border-radius:10px;font-size:15px}.search button,.btn{border:0;background:#ffbd3d;color:#17243a;font-weight:750;padding:13px 18px;border-radius:10px;cursor:pointer}
+main{padding:22px 16px 50px}.notice{background:#fff8e6;border:1px solid #f3d58a;padding:12px 14px;border-radius:10px;color:#77510a;font-size:13px;margin-bottom:18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}.stat,.panel,.job{background:white;border:1px solid var(--line);border-radius:14px}.stat{padding:15px}.stat b{display:block;font-size:22px;color:var(--blue)}.stat span{font-size:12px;color:var(--muted)}
+.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 12px}.section-title h2{font-size:20px;margin:0}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}.chip{white-space:nowrap;border:1px solid #d8e0ec;background:#fff;color:#34445d;border-radius:999px;padding:9px 13px;cursor:pointer}.chip.active{background:var(--navy);color:white;border-color:var(--navy)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:16px}.jobs{display:grid;gap:12px}.job{padding:16px}.jobtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.job h3{margin:0 0 7px;font-size:17px}.meta{font-size:13px;color:var(--muted);line-height:1.7}.pill{font-size:11px;font-weight:700;padding:5px 8px;border-radius:20px;background:#eaf2ff;color:#1e55a5;white-space:nowrap}.jobfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:13px;padding-top:12px;border-top:1px solid var(--line)}.deadline{font-size:12px;color:#9a4b12}.details{color:var(--blue);font-size:13px;font-weight:750;text-decoration:none}
+.panel{padding:16px;height:max-content}.panel h3{margin:0 0 12px}.panel a{display:block;color:#2455a0;text-decoration:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.panel p{font-size:12px;color:var(--muted);line-height:1.6}
+.empty{background:#fff;border:1px dashed #bdc9d9;border-radius:12px;padding:25px;text-align:center;color:var(--muted)}
+footer{background:#0e1e35;color:#d7e3f5;padding:24px 16px;font-size:12px;line-height:1.7}footer a{color:#a8ceff}
+.modal{display:none;position:fixed;inset:0;background:#07172dcc;padding:18px;z-index:5;align-items:center;justify-content:center}.modal.show{display:flex}.modalbox{background:#fff;border-radius:15px;padding:22px;max-width:520px;width:100%;max-height:85vh;overflow:auto}.modalbox h2{margin-top:0}.close{float:right;border:0;background:#edf2f8;border-radius:8px;padding:7px 11px;cursor:pointer}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:11px}.stat b{font-size:18px}.panel{order:2}.search button{padding:12px}.jobtop{display:block}.pill{display:inline-block;margin-top:5px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top"><div class="brand">JOB <span>ALERT</span> 24</div><div class="tag">ALL INDIA • WEST BENGAL</div></div>
+  <div class="hero">
+   <h1>চাকরির খবর, এবার এক জায়গায়</h1>
+   <p>সরকারি চাকরি • বেসরকারি চাকরি • অ্যাডমিট কার্ড • রেজাল্ট</p>
+   <div class="search"><input id="searchInput" type="search" placeholder="চাকরির নাম, বিভাগ বা যোগ্যতা লিখুন..."><button id="searchBtn">খুঁজুন</button></div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="notice"><b>নমুনা ওয়েবসাইট:</b> এখানে দেখানো চাকরিগুলো Demo Data—এগুলোকে বর্তমান নিয়োগ বিজ্ঞপ্তি মনে করবেন না। প্রকাশের আগে অফিসিয়াল নোটিফিকেশন যাচাই করে তথ্য যোগ করুন।</div>
+ <div class="stats">
+  <div class="stat"><b>All India</b><span>সারা ভারতের চাকরি</span></div>
+  <div class="stat"><b>West Bengal</b><span>পশ্চিমবঙ্গের চাকরি</span></div>
+  <div class="stat"><b>24/7</b><span>আপডেট দেখার সুবিধা</span></div>
+ </div>
+ <div class="section-title"><h2>চাকরি খুঁজুন</h2></div>
+ <div class="filters" id="filters">
+  <button class="chip active" data-filter="সব">সব</button><button class="chip" data-filter="West Bengal">West Bengal</button><button class="chip" data-filter="Central">Central Govt</button><button class="chip" data-filter="Railway">Railway</button><button class="chip" data-filter="SSC">SSC</button><button class="chip" data-filter="Banking">Banking</button><button class="chip" data-filter="Private">Private</button>
+ </div>
+ <div class="layout">
+  <section>
+   <div class="section-title"><h2>Latest Job Updates</h2><span id="count" class="meta"></span></div>
+   <div class="jobs" id="jobs"></div>
+  </section>
+  <aside class="panel">
+   <h3>দরকারি বিভাগ</h3>
+   <a href="#jobs" data-side="Admit Card">Admit Card</a>
+   <a href="#jobs" data-side="Result">Exam Result</a>
+   <a href="#jobs" data-side="Syllabus">Syllabus</a>
+   <a href="#jobs" data-side="Answer Key">Answer Key</a>
+   <h3 style="margin-top:20px">গুরুত্বপূর্ণ লিংক</h3>
+   <a href="https://www.upsc.gov.in/" target="_blank" rel="noopener">UPSC Official Website ↗</a>
+   <a href="https://www.ssc.gov.in/" target="_blank" rel="noopener">SSC Official Website ↗</a>
+   <a href="https://www.rrbapply.gov.in/" target="_blank" rel="noopener">Railway Recruitment ↗</a>
+   <a href="https://psc.wb.gov.in/" target="_blank" rel="noopener">WBPSC Official Website ↗</a>
+   <a href="https://prb.wb.gov.in/" target="_blank" rel="noopener">WB Police Recruitment ↗</a>
+   <p>চাকরির শর্ত, বয়সসীমা, ফি ও শেষ তারিখের জন্য সংশ্লিষ্ট প্রতিষ্ঠানের অফিসিয়াল বিজ্ঞপ্তিই চূড়ান্ত।</p>
+  </aside>
+ </div>
+</main>
+<footer><div class="wrap"><b>JOB ALERT 24</b><br>চাকরির তথ্য সহজ ভাষায় পৌঁছে দেওয়ার একটি স্বাধীন তথ্যভিত্তিক উদ্যোগ।<br>আমরা কোনো সরকারি সংস্থা নই এবং চাকরি দেওয়ার নিশ্চয়তা দিই না। আবেদন করার আগে অফিসিয়াল ওয়েবসাইটে তথ্য যাচাই করুন।<br>© 2026 JOB ALERT 24</div></footer>
+<div class="modal" id="modal"><div class="modalbox"><button class="close" id="closeModal">বন্ধ করুন ✕</button><div id="modalContent"></div></div></div>
+<script>
+const jobs = [
+ {title:"উদাহরণ: পশ্চিমবঙ্গের সরকারি নিয়োগ",dept:"West Bengal",type:"Demo • State Government",qual:"যোগ্যতা: অফিসিয়াল বিজ্ঞপ্তি দেখুন",date:"শেষ তারিখ: যাচাই করা হয়নি",desc:"এটি শুধু ওয়েবসাইটের ডিজাইন দেখানোর জন্য নমুনা পোস্ট। আসল বিজ্ঞপ্তি, যোগ্যতা ও তারিখ যোগ করুন।",url:"https://psc.wb.gov.in/"},
+ {title:"উদাহরণ: কেন্দ্রীয় সরকারি নিয়োগ",dept:"Central",type:"Demo • Central Government",qual:"যোগ্যতা: অফিসিয়াল বিজ্ঞপ্তি দেখুন",date:"শেষ তারিখ: যাচাই করা হয়নি",desc:"এটি Demo Data। আবেদন করার আগে সংশ্লিষ্ট দপ্তরের বিজ্ঞপ্তি যাচাই করুন।",url:"https://www.upsc.gov.in/"},
+ {title:"উদাহরণ: Railway Recruitment",dept:"Railway",type:"Demo • Railway",qual:"যোগ্যতা: অফিসিয়াল বিজ্ঞপ্তি দেখুন",date:"শেষ তারিখ: যাচাই করা হয়নি",desc:"এটি Demo Data; কোনো চলমান শূন্যপদের দাবি নয়।",url:"https://www.rrbapply.gov.in/"},
+ {title:"উদাহরণ: SSC Recruitment",dept:"SSC",type:"Demo • Staff Selection",qual:"যোগ্যতা: অফিসিয়াল বিজ্ঞপ্তি দেখুন",date:"শেষ তারিখ: যাচাই করা হয়নি",desc:"এটি Demo Data। নতুন বিজ্ঞপ্তি প্রকাশিত হলে যাচাই করা তথ্য দিয়ে প্রতিস্থাপন করুন।",url:"https://www.ssc.gov.in/"},
+ {title:"উদাহরণ: Private Company Vacancy",dept:"Private",type:"Demo • Private Sector",qual:"যোগ্যতা: নিয়োগদাতার বিজ্ঞপ্তি দেখুন",date:"শেষ তারিখ: যাচাই করা হয়নি",desc:"প্রতিষ্ঠানের পরিচয় ও চাকরির সত্যতা যাচাই না করে কোনো আবেদন বা অর্থপ্রদান করবেন না।",url:"#"}
+];
+let active="সব";
+const jobsEl=document.getElementById("jobs"), countEl=document.getElementById("count");
+function render(){
+ const q=document.getElementById("searchInput").value.trim().toLowerCase();
+ const list=jobs.filter(j=>(active==="সব"||j.dept===active)&&(`${j.title} ${j.dept} ${j.type} ${j.qual}`).toLowerCase().includes(q));
+ countEl.textContent=list.length+"টি পোস্ট";
+ jobsEl.innerHTML=list.length?list.map((j,i)=>`<article class="job"><div class="jobtop"><div><h3>${j.title}</h3><div class="meta">${j.type}<br>${j.qual}</div></div><span class="pill">${j.dept}</span></div><div class="jobfoot"><span class="deadline">${j.date}</span><a class="details" href="#" data-index="${jobs.indexOf(j)}">বিস্তারিত দেখুন →</a></div></article>`).join(""):'<div class="empty">কোনো পোস্ট পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</div>';
+}
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-filter]");if(!b)return;active=b.dataset.filter;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render()});
+document.getElementById("searchBtn").onclick=render;
+document.getElementById("searchInput").addEventListener("input",render);
+jobsEl.addEventListener("click",e=>{const a=e.target.closest("[data-index]");if(!a)return;e.preventDefault();const j=jobs[+a.dataset.index];document.getElementById("modalContent").innerHTML=`<h2>${j.title}</h2><p><b>বিভাগ:</b> ${j.dept}</p><p>${j.desc}</p><p>${j.qual}</p><p>${j.date}</p><p><a href="${j.url}" target="_blank" rel="noopener">অফিসিয়াল ওয়েবসাইট খুলুন ↗</a></p>`;document.getElementById("modal").classList.add("show")});
+document.getElementById("closeModal").onclick=()=>document.getElementById("modal").classList.remove("show");
+document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")e.currentTarget.classList.remove("show")});
+document.querySelectorAll("[data-side]").forEach(a=>a.addEventListener("click",()=>{active="সব";document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x.dataset.filter==="সব"));document.getElementById("searchInput").value=a.dataset.side;render()}));
+render();
+</script>
+</body>
+</html>

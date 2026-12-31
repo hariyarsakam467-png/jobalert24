@@ -33,6 +33,7 @@ footer{background:#071f38;color:#d9e8f7;padding:24px 16px;font-size:12px;text-al
 <a href="https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17985469599214.pdf" target="_blank" rel="noopener">Official Notification PDF ↗</a>
 <a href="https://hr.wbhealth.gov.in/" target="_blank" rel="noopener">Official Online Recruitment ↗</a>
 </article>
+<div id="dynamicJobs" class="grid" aria-live="polite" style="margin-top:12px"></div>
 <div class="notice" style="margin-top:12px"><b>যাচাইয়ের তারিখ: ৩১ ডিসেম্বর ২০২৬।</b> আবেদন করার আগে PDF-এর Annexure-A-তে নিজের পদের যোগ্যতা, বয়স, শর্ত ও প্রয়োজনীয় নথি ভালো করে মিলিয়ে নিন। ওয়েবসাইটে তথ্য বদলালে সরকারি পোর্টালের সর্বশেষ নির্দেশই চূড়ান্ত।</div>
 </section>
 <section id="boards"><div class="section-head"><div><h2>সরকারি নিয়োগ বোর্ড ও পোর্টাল</h2><p>বিজ্ঞপ্তি, আবেদন, অ্যাডমিট কার্ড ও ফলাফলের জন্য অফিসিয়াল সাইট</p></div></div><div class="grid" id="boardGrid">
@@ -46,5 +47,25 @@ footer{background:#071f38;color:#d9e8f7;padding:24px 16px;font-size:12px;text-al
 </div><p id="empty" style="display:none;color:#64748b;font-size:13px">কোনও মিল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</p></section>
 <section id="notice"><div class="section-head"><div><h2>আবেদনের আগে সতর্কতা</h2></div></div><div class="card"><p>১. সবসময় মূল সরকারি বিজ্ঞপ্তি (PDF) পড়ুন।<br>২. বয়স, শিক্ষাগত যোগ্যতা, সংরক্ষণ, ফি ও শেষ তারিখ নিজে যাচাই করুন।<br>৩. কোনও ব্যক্তি বা অননুমোদিত সাইটকে চাকরি পাইয়ে দেওয়ার জন্য টাকা দেবেন না।<br>৪. JOB ALERT 24 একটি স্বাধীন তথ্য সহায়ক পোর্টাল; এটি কোনও সরকারি নিয়োগ সংস্থা নয়।</p></div></section></main>
 <footer>© 2026 JOB ALERT 24 • Independent information portal<br>সরকারি ওয়েবসাইটের নির্দেশই চূড়ান্ত।</footer>
-<script>function filterCards(){const term=(document.getElementById('q').value||'').trim().toLowerCase();let count=0;document.querySelectorAll('#updates .job,#boardGrid .card').forEach(card=>{const ok=!term||(card.innerText+' '+(card.dataset.search||'')).toLowerCase().includes(term);card.style.display=ok?'block':'none';if(ok)count++});document.getElementById('empty').style.display=count?'none':'block'}</script>
+<script>function filterCards(){const term=(document.getElementById('q').value||'').trim().toLowerCase();let count=0;document.querySelectorAll('#updates .job,#boardGrid .card').forEach(card=>{const ok=!term||(card.innerText+' '+(card.dataset.search||'')).toLowerCase().includes(term);card.style.display=ok?'block':'none';if(ok)count++});document.getElementById('empty').style.display=count?'none':'block'}async function loadExtraJobs(){
+ const host=document.getElementById('dynamicJobs');
+ try{
+  const res=await fetch('./jobs.json',{cache:'no-store'});
+  if(!res.ok) return;
+  const items=await res.json();
+  items.forEach(item=>{
+   const card=document.createElement('article'); card.className='card job';
+   card.dataset.search=[item.title,item.department,item.type,item.description].join(' ').toLowerCase();
+   const pill=document.createElement('span'); pill.className='pill'; pill.textContent=item.type||'নতুন আপডেট'; card.append(pill);
+   const h=document.createElement('h3'); h.textContent=item.title||'নিয়োগ বিজ্ঞপ্তি'; card.append(h);
+   const meta=document.createElement('div'); meta.className='meta';
+   meta.textContent=(item.department?'দপ্তর: '+item.department+' | ':'')+(item.deadline?'শেষ তারিখ: '+item.deadline:''); card.append(meta);
+   const para=document.createElement('p'); para.textContent=item.description||''; card.append(para);
+   if(item.link){const a=document.createElement('a');a.href=item.link;a.target='_blank';a.rel='noopener';a.textContent='Official Link ↗';card.append(a)}
+   host.append(card);
+  });
+ }catch(e){/* jobs.json is optional until the first upload */}
+}
+loadExtraJobs();
+</script>
 </body></html>
